@@ -104,8 +104,8 @@ Fecha | Actividad   principal | Participantes
 13-sep | Presentación   interna de avances y próximos pasos | Todo   el equipo
 14-sep | Revisión   de Issues y asignación por nomenclatura (USXX-TKYY) | Natalia,   Agustín
 15-sep | Actualización   de wiki con resumen de tareas y responsables | Mónica   (documentación)
-16-sep | Cierre   de sprint y evaluación del trabajo colaborativo | Todo   el equipo
 16-sep | Creamos carpetas frontend y backend | Todo   el equipo
+16-sep | Cierre   de sprint y evaluación del trabajo colaborativo | Todo   el equipo
 
 
 </body>
