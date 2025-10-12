@@ -57,7 +57,59 @@ Formato: Video presentación Duración: 5 minutos Contenido:
 <br></br>
 <br></br>
 
- # d. 🔗 Enlaces a Issues
+# d. Retrospective – Autoevaluación del equipo
+Fecha: 13 de octubre de 2025 -  Participantes: Natalia, Alejandra, Agustín, Cristian y Ezequiel
+***
+
+
+Reflexión grupal:
+
+Durante este sprint, el equipo demostró un alto nivel de compromiso y colaboración. Cada integrante asumió tareas específicas y contribuyó activamente al cumplimiento de los objetivos. Se logró una buena comunicación interna, especialmente a través de las dailys y el uso de Discord para resolver dudas en tiempo real.
+
+__Fortalezas:__
+
+Distribución equilibrada de tareas técnicas y visuales.
+
+Documentación clara y actualizada en la wiki.
+
+Resolución autónoma de errores en el entorno de despliegue.
+
+__Aspectos a mejorar:__
+
+Validar dependencias entre tareas antes de iniciar el desarrollo.
+
+Consolidar criterios de aceptación desde el inicio del sprint.
+
+Mejorar la gestión del tiempo en la carga de avances a GitHub.
+
+__Compromisos para el próximo sprint:__
+
+Usar checklist visual por historia de usuario.
+
+Integrar pruebas funcionales simples.
+
+Consolidar una presentación final con entregables visuales.
+<br></br>
+<br></br>
+# e. Novedades del equipo
+
+🧩 Se desarrolló un formulario de reservas funcional, conectado a una base de datos mediante un CRUD en Python, como parte del aprendizaje práctico del equipo.
+
+🌐 Se implementó una versión del sitio en WordPress, alojada en InfinityFree, para validar el diseño visual y la estructura de navegación.
+
+🛠️ Se resolvieron errores de despliegue, incluyendo enlaces rotos y conflictos de carga en el hosting gratuito.
+
+📁 Se actualizó la documentación técnica, incluyendo la wiki del Sprint 2, los Issues en GitHub y el diseño final en Canva.
+
+💬 Se fortaleció la comunicación interna, con reuniones diarias y acuerdos claros en el planning y la retrospective.
+<br></br>
+<br></br>
+
+ # f. enlaces de la documentación actualizada
+<br></br>
+<br></br>
+
+ # g. 🔗 Enlaces a Issues
 
 ISSUE | Historia de Usuario | Tarea | Enlace
 -- | -- | -- | --
