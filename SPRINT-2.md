@@ -58,11 +58,10 @@ Formato: Video presentación Duración: 5 minutos Contenido:
 <br></br>
 
 # d. Retrospective – Autoevaluación del equipo
-Fecha: 13 de octubre de 2025 -  Participantes: Natalia, Alejandra, Agustín, Cristian y Ezequiel
-***
+Fecha: 13 de octubre de 2025 -  __Participantes__: Natalia, Alejandra, Agustín
 
 
-Reflexión grupal:
+__Reflexión grupal:__
 
 Durante este sprint, el equipo demostró un alto nivel de compromiso y colaboración. Cada integrante asumió tareas específicas y contribuyó activamente al cumplimiento de los objetivos. Se logró una buena comunicación interna, especialmente a través de las dailys y el uso de Discord para resolver dudas en tiempo real.
 
@@ -119,8 +118,50 @@ Consolidar una presentación final con entregables visuales.
 | #24   | US-15 | Diseñar formulario de contacto y procesar envío | [Issue #24](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/24) |
 | #25   | US-16 | Ajustes responsive en todas las páginas | [Issue #25](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/25) |
 | #26   | MAINTON Sprint 2 | Verificación de errores en InfinityFree y enlaces internos | [Issue #26](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/26) |
+<br></br>
+<br></br>
 
+###Soy Natalia 	la Product Owner 
 
+__ Habilidades adquiridas durante la cursada__
+Durante el desarrollo del proyecto Hotel & Spa Champaquí, el equipo incorporó diversas habilidades técnicas, metodológicas y colaborativas, alineadas con los objetivos de la cursada:
+
+### Técnicas y de programación
+
+Manejo de estructuras CRUD en Python y PHP con conexión a bases de datos (SQLite, MySQL).
+
+Implementación de formularios funcionales con validación de campos.
+
+Integración de APIs externas (Google Maps, WPForms).
+
+Maquetado web con HTML, CSS, Bootstrap y diseño responsive.
+
+Uso de WordPress como CMS para prototipado y despliegue inicial.
+
+### Metodologías ágiles
+Aplicación de roles Scrum (Product Owner, Scrum Master, Development Team).
+
+Organización de tareas mediante Sprint Planning, Daily Meetings y Retrospectives.
+
+Uso de GitHub Projects y Kanban para la gestión de Issues, Milestones y tareas técnicas (TK).
+
+Trazabilidad entre Historias de Usuario (HU), tareas técnicas (TK) y entregables.
+
+### Documentación y trabajo colaborativo
+Creación de wikis técnicas con tablas, enlaces y checklist de seguimiento.
+
+Redacción de especificaciones IEEE 830 y plantillas de documentación funcional.
+
+Organización del repositorio con ramas, carpetas y control de versiones.
+
+Resolución de errores en entornos de prueba (InfinityFree, WordPress).
+
+### Comunicación y presentación
+Coordinación efectiva entre los 5 integrantes del equipo.
+
+Presentación clara de avances y entregables en cada sprint.
+
+Uso de herramientas visuales (Canva, diagramas, wireframes) para mejorar la comprensión del proyecto.
 
 
 
