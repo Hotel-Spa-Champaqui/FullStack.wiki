@@ -163,6 +163,48 @@ Presentación clara de avances y entregables en cada sprint.
 
 Uso de herramientas visuales (Canva, diagramas, wireframes) para mejorar la comprensión del proyecto.
 
+***
+Soy Alejandra Elizabeth López Development Team (Equipo de Desarrollo)
+Desarrolladora Frontend – documentación, diseño UI y publicación web.
+💻 Habilidades Técnicas
+
+* Maquetación y diseño responsive con HTML5, CSS3 y Bootstrap.
+
+* Implementación y personalización del sitio en WordPress.
+
+* Integración del formulario de contacto funcional (WPForms + SMTP).
+
+* Publicación del sitio en InfinityFree con configuración de base de datos.
+
+* Creación de galería de imágenes y mapa interactivo con Google Maps.
+
+⚙️ Habilidades de Gestión y Documentación
+
+* Actualización del documento IEEE 830 (ERS) con requerimientos del Sprint 2.
+
+* Seguimiento de issues y tareas (TK) en GitHub Projects.
+
+* Aplicación de la metodología Scrum en la organización y control del Sprint.
+
+* Uso de tableros Kanban para el seguimiento del flujo de trabajo.
+
+* Control de versiones con Git y GitHub (ramas, commits, merges).
+
+🤝 Habilidades Blandas
+
+* Trabajo colaborativo entre áreas de frontend, backend y documentación.
+
+* Comunicación efectiva y organización dentro del equipo.
+
+* Responsabilidad y cumplimiento de entregas.
+
+* Adaptabilidad ante errores y ajustes en producción.
+
+* Enfoque en la mejora continua y en la calidad del producto final.
+
+🧩 Conclusión : el Sprint 2 permitió consolidar la versión en línea del sitio del Hotel Spa Champaquí, integrando las funcionalidades clave para la interacción con los usuarios y asegurando un diseño profesional, funcional y adaptable a distintos dispositivos.
+
+
 
 
 
