@@ -206,6 +206,27 @@ Desarrolladora Frontend – documentación, diseño UI y publicación web.
 
 
 
+ ## Soy Agustín Nicolás Palomeque el Scrum master del proyecto
+
+ ## Habilidades Adquiridas Durante la Cursada
+Durante la formación, desarrollé habilidades técnicas y metodológicas clave para liderar equipos ágiles y facilitar el desarrollo de productos digitales:
+__Metodologías Ágiles y Gestión de Proyectos__
+- Aplicación práctica de Scrum como marco de trabajo ágil.
+- Uso de Kanban para la visualización del flujo de trabajo.
+- Gestión de tareas mediante Issues, Milestones y Proyectos en GitHub.
+- Documentación colaborativa con GitHub Wiki.
+ __Herramientas y Tecnologías__
+- Manejo de Git y GitHub para control de versiones y trabajo colaborativo.
+- Uso de Visual Studio Code y línea de comandos para ejecutar tareas básicas de desarrollo.
+- Implementación de sitios web en WordPress, incluyendo:
+- Instalación y configuración en InfinityFree (hosting gratuito).
+- Personalización de plantillas y gestión de contenido.
+ ## Habilidades Complementarias
+- Comunicación efectiva con equipos multidisciplinarios.
+- Facilitación de ceremonias Scrum: Daily, Sprint Planning, Review y Retrospective.
+- Resolución de impedimentos y mejora continua del equipo.
+
+
 
 
 
