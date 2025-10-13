@@ -121,52 +121,64 @@ Consolidar una presentación final con entregables visuales.
 <br></br>
 <br></br>
 
-###Soy Natalia 	la Product Owner 
+# Habilidades Adquiridas:
 
-__ Habilidades adquiridas durante la cursada__
-Durante el desarrollo del proyecto Hotel & Spa Champaquí, el equipo incorporó diversas habilidades técnicas, metodológicas y colaborativas, alineadas con los objetivos de la cursada:
+### Soy Natalia Zavala, la Product Owner del proyecto Hotel & Spa 
 
-### Técnicas y de programación
+## __Habilidades adquiridas durante la cursada__
+Durante el desarrollo del proyecto Hotel & Spa Champaquí, he incorporado diversas habilidades técnicas, metodológicas y colaborativas, alineadas con los objetivos de la cursada:
 
-Manejo de estructuras CRUD en Python y PHP con conexión a bases de datos (SQLite, MySQL).
+## __Técnicas y de programación__
 
-Implementación de formularios funcionales con validación de campos.
+* Manejo de estructuras CRUD en Python y PHP con conexión a bases de datos (SQLite, MySQL).
 
-Integración de APIs externas (Google Maps, WPForms).
+* Implementación de formularios funcionales con validación de campos.
 
-Maquetado web con HTML, CSS, Bootstrap y diseño responsive.
+* Integración de APIs externas (Google Maps, WPForms).
 
-Uso de WordPress como CMS para prototipado y despliegue inicial.
+* Maquetado web con HTML, CSS, Bootstrap y diseño responsive.
 
-### Metodologías ágiles
-Aplicación de roles Scrum (Product Owner, Scrum Master, Development Team).
+* Uso de WordPress como CMS para prototipado y despliegue inicial.
 
-Organización de tareas mediante Sprint Planning, Daily Meetings y Retrospectives.
+## __Metodologías ágiles__
 
-Uso de GitHub Projects y Kanban para la gestión de Issues, Milestones y tareas técnicas (TK).
+* Aplicación de roles Scrum (Product Owner, Scrum Master, Development Team).
 
-Trazabilidad entre Historias de Usuario (HU), tareas técnicas (TK) y entregables.
+* Organización de tareas mediante Sprint Planning, Daily Meetings y Retrospectives.
 
-### Documentación y trabajo colaborativo
-Creación de wikis técnicas con tablas, enlaces y checklist de seguimiento.
+* Uso de GitHub Projects y Kanban para la gestión de Issues, Milestones y tareas técnicas (TK).
 
-Redacción de especificaciones IEEE 830 y plantillas de documentación funcional.
+* Trazabilidad entre Historias de Usuario (HU), tareas técnicas (TK) y entregables.
 
-Organización del repositorio con ramas, carpetas y control de versiones.
+## __Documentación y trabajo colaborativo__
 
-Resolución de errores en entornos de prueba (InfinityFree, WordPress).
+* Creación de wikis técnicas con tablas, enlaces y checklist de seguimiento.
 
-### Comunicación y presentación
-Coordinación efectiva entre los 5 integrantes del equipo.
+* Redacción de especificaciones IEEE 830 y plantillas de documentación funcional.
 
-Presentación clara de avances y entregables en cada sprint.
+* Organización del repositorio con ramas, carpetas y control de versiones.
 
-Uso de herramientas visuales (Canva, diagramas, wireframes) para mejorar la comprensión del proyecto.
+* Resolución de errores en entornos de prueba (InfinityFree, WordCreación de wikis técnicas con tablas, enlaces y checklist de seguimiento.
 
-***
-Soy Alejandra Elizabeth López Development Team (Equipo de Desarrollo)
+* Redacción de especificaciones IEEE 830 y plantillas de documentación funcional.
+Press).
+
+## __Comunicación y presentación__
+
+* Coordinación efectiva entre los 5 integrantes del equipo.
+
+* Presentación clara de avances y entregables en cada sprint.
+
+* Uso de herramientas visuales (Canva, diagramas, wireframes) para mejorar la comprensión del proyecto.
+
+<br></br>
+<br></br>
+
+### Soy Alejandra Elizabeth López Development Team (Equipo de Desarrollo)
+
 Desarrolladora Frontend – documentación, diseño UI y publicación web.
-💻 Habilidades Técnicas
+
+## __Habilidades Técnicas__
 
 * Maquetación y diseño responsive con HTML5, CSS3 y Bootstrap.
 
@@ -178,7 +190,7 @@ Desarrolladora Frontend – documentación, diseño UI y publicación web.
 
 * Creación de galería de imágenes y mapa interactivo con Google Maps.
 
-⚙️ Habilidades de Gestión y Documentación
+## __Habilidades de Gestión y Documentación__
 
 * Actualización del documento IEEE 830 (ERS) con requerimientos del Sprint 2.
 
@@ -190,7 +202,7 @@ Desarrolladora Frontend – documentación, diseño UI y publicación web.
 
 * Control de versiones con Git y GitHub (ramas, commits, merges).
 
-🤝 Habilidades Blandas
+## __Habilidades Blandas__
 
 * Trabajo colaborativo entre áreas de frontend, backend y documentación.
 
@@ -202,29 +214,28 @@ Desarrolladora Frontend – documentación, diseño UI y publicación web.
 
 * Enfoque en la mejora continua y en la calidad del producto final.
 
-🧩 Conclusión : el Sprint 2 permitió consolidar la versión en línea del sitio del Hotel Spa Champaquí, integrando las funcionalidades clave para la interacción con los usuarios y asegurando un diseño profesional, funcional y adaptable a distintos dispositivos.
+<br></br>
+<br></br>
 
+ ### Soy Agustín Nicolás Palomeque el Scrum master del proyecto
 
-
- ## Soy Agustín Nicolás Palomeque el Scrum master del proyecto
-
- ## Habilidades Adquiridas Durante la Cursada
+ ## __Habilidades Adquiridas Durante la Cursada__
 Durante la formación, desarrollé habilidades técnicas y metodológicas clave para liderar equipos ágiles y facilitar el desarrollo de productos digitales:
-__Metodologías Ágiles y Gestión de Proyectos__
-- Aplicación práctica de Scrum como marco de trabajo ágil.
-- Uso de Kanban para la visualización del flujo de trabajo.
-- Gestión de tareas mediante Issues, Milestones y Proyectos en GitHub.
-- Documentación colaborativa con GitHub Wiki.
- __Herramientas y Tecnologías__
-- Manejo de Git y GitHub para control de versiones y trabajo colaborativo.
-- Uso de Visual Studio Code y línea de comandos para ejecutar tareas básicas de desarrollo.
-- Implementación de sitios web en WordPress, incluyendo:
-- Instalación y configuración en InfinityFree (hosting gratuito).
+## __Metodologías Ágiles y Gestión de Proyectos__
+* Aplicación práctica de Scrum como marco de trabajo ágil.
+*  Uso de Kanban para la visualización del flujo de trabajo.
+*  Gestión de tareas mediante Issues, Milestones y Proyectos en GitHub.
+*  Documentación colaborativa con GitHub Wiki.
+## __Herramientas y Tecnologías__
+*  Manejo de Git y GitHub para control de versiones y trabajo colaborativo.
+*  Uso de Visual Studio Code y línea de comandos para ejecutar tareas básicas de desarrollo.
+*  Implementación de sitios web en WordPress, incluyendo:
+*  Instalación y configuración en InfinityFree (hosting gratuito).
 - Personalización de plantillas y gestión de contenido.
- ## Habilidades Complementarias
-- Comunicación efectiva con equipos multidisciplinarios.
-- Facilitación de ceremonias Scrum: Daily, Sprint Planning, Review y Retrospective.
-- Resolución de impedimentos y mejora continua del equipo.
+## __Habilidades Complementarias__
+*  Comunicación efectiva con equipos multidisciplinarios.
+*  Facilitación de ceremonias Scrum: Daily, Sprint Planning, Review y Retrospective.
+*  Resolución de impedimentos y mejora continua del equipo.
 
 
 
