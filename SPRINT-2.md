@@ -237,7 +237,20 @@ Durante la formación, desarrollé habilidades técnicas y metodológicas clave 
 *  Facilitación de ceremonias Scrum: Daily, Sprint Planning, Review y Retrospective.
 *  Resolución de impedimentos y mejora continua del equipo.
 
+## Cristian Herrera desarrollador del proyecto 
+## Habilidades adquiridas en el Proyecto Integrador
+Durante el desarrollo del proyecto integrador, adquirí y fortalecí diversas habilidades técnicas y organizativas que me permitieron trabajar de manera colaborativa y eficiente:
 
+* WordPress: Aprendí a crear y administrar sitios web dinámicos, personalizando temas, instalando plugins y gestionando contenido de forma profesional.
 
+* InfinityFree: Utilicé esta plataforma de hosting gratuito para publicar el sitio web, configurando el dominio, subiendo archivos y asegurando su funcionamiento en línea.
+
+* Wiki: Implementé documentación colaborativa del proyecto mediante una wiki, facilitando el registro de avances, decisiones técnicas y recursos compartidos.
+
+* GitHub: Manejo de control de versiones con GitHub, incluyendo la creación de repositorios, gestión de ramas, resolución de conflictos y trabajo colaborativo en código.
+
+* Kanban: Aplicación de metodologías ágiles mediante tableros Kanban para organizar tareas, asignar responsabilidades y visualizar el progreso del equipo.
+
+* Visual Studio: Utilicé este entorno de desarrollo para editar código, depurar errores y trabajar con tecnologías web como HTML, CSS y JavaScript.
 
 
