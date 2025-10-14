@@ -10,3 +10,6 @@ Plantilla Historias de Usuarios:  https://github.com/Hotel-Spa-Champaqui/FullSta
 
 
 ![Diagrama de clases](https://github.com/user-attachments/assets/25a929e4-5d0d-4d63-ae9c-074317849441)
+
+
+https://youtu.be/w2TS07d6d_0
