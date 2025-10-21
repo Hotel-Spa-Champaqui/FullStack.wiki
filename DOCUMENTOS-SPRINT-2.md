@@ -1,16 +1,9 @@
-Video Sprint 2: https://youtu.be/w2TS07d6d_0
+## 🧾 Tabla de Correcciones y Recursos – Sprint 2 | Hotel & Spa Champaquí
 
-IEE830:  https://github.com/Hotel-Spa-Champaqui/FullStack/blob/feature/Documentos/Documentos/Proyecto_Hotel_Champaqui_IEEE830_Sprints_2%5B1%5D.pdf
-Plantilla Historias de Usuarios:  https://github.com/Hotel-Spa-Champaqui/FullStack/blob/feature/Documentos/Documentos/PLANTILLA-%20Historia%20de%20usuario%20Hotal%20Champaqu%C3%AD.pdf
-
-
-![DER](https://github.com/user-attachments/assets/fae551da-d8f5-4c4d-8dd0-cce6b3545c7b) 
-
-
-
-
-
-
-![Diagrama de clases](https://github.com/user-attachments/assets/25a929e4-5d0d-4d63-ae9c-074317849441)
+| Elemento                          | Estado Actual / Observación                                                                 | Acción Requerida                                                                 | Recurso / Enlace                                                                 |
+|----------------------------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| Video Sprint 2                    | Presentación realizada                                                                     | Asegurar que refleja los cambios corregidos                                      | [Ver video](https://youtu.be/w2TS07d6d_0)                                        |
+| Documento IEEE 830              | No actualizado, faltan requerimientos por rol                                              | Completar requerimientos funcionales y no funcionales, incluir rol administrador | [IEEE830 Sprint 2](https://github.com/Hotel-Spa-Champaqui/FullStack/blob/feature/Documentos/Documentos/Proyecto_Hotel_Champaqui_IEEE830_Sprints_2%5B1%5D.pdf) |
+| Historias de Usuario            | Faltan US de administrador, sin plantilla unificada                                        | Crear US para administrador, aplicar plantilla estándar                          | [Plantilla US](https://github.com/Hotel-Spa-Champaqui/FullStack/blob/feature/Documentos/Documentos/PLANTILLA-%20
 
 
