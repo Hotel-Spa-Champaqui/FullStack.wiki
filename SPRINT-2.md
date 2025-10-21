@@ -112,12 +112,12 @@ Consolidar una presentación final con entregables visuales.
 
 | ISSUE | Historia de Usuario | Tarea | Enlace |
 |-------|----------------------|-------|--------|
-| #21   | US-12 | Implementar galería de fotos y lightbox | [Issue #21](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/21) |
-| #22   | US-13 | Maquetar página de servicios y animaciones | [Issue #22](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/22) |
-| #23   | US-14 | Integrar Google Maps con coordenadas del hotel | [Issue #23](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/23) |
-| #24   | US-15 | Diseñar formulario de contacto y procesar envío | [Issue #24](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/24) |
-| #25   | US-16 | Ajustes responsive en todas las páginas | [Issue #25](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/25) |
-| #26   | MAINTON Sprint 2 | Verificación de errores en InfinityFree y enlaces internos | [Issue #26](https://github.com/Hotel-Spa-Champaqui/FullStack/issues/26) |
+| #21   | US-12 | Implementar galería de fotos y lightbox | [Issue #21](https://github.com/orgs/Hotel-Spa-Champaqui/projects/1/views/1?pane=issue&itemId=133281409&issue=Hotel-Spa-Champaqui%7CFullStack%7C5) |
+| #22   | US-13 | Maquetar página de servicios y animaciones | [Issue #22](https://github.com/orgs/Hotel-Spa-Champaqui/projects/1/views/1?pane=issue&itemId=133281419&issue=Hotel-Spa-Champaqui%7CFullStack%7C6) |
+| #23   | US-14 | Integrar Google Maps con coordenadas del hotel | [Issue #23](https://github.com/orgs/Hotel-Spa-Champaqui/projects/1/views/1?pane=issue&itemId=133281420&issue=Hotel-Spa-Champaqui%7CFullStack%7C7) |
+| #24   | US-15 | Diseñar formulario de contacto y procesar envío | [Issue #24](https://github.com/orgs/Hotel-Spa-Champaqui/projects/1?pane=issue&itemId=133281421&issue=Hotel-Spa-Champaqui%7CFullStack%7C8) |
+| #25   | US-16 | Ajustes responsive en todas las páginas | [Issue #25](https://github.com/orgs/Hotel-Spa-Champaqui/projects/1/views/1?pane=issue&itemId=133281422&issue=Hotel-Spa-Champaqui%7CFullStack%7C9) |
+| #26   | MAINTON Sprint 2 | Verificación de errores en InfinityFree y enlaces internos | [Issue #26](https://github.com/orgs/Hotel-Spa-Champaqui/projects/1/views/1?pane=issue&itemId=133281423&issue=Hotel-Spa-Champaqui%7CFullStack%7C10) |
 <br></br>
 <br></br>
 
