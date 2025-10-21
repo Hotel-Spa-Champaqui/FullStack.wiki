@@ -52,7 +52,7 @@ Formato: Video presentación Duración: 5 minutos Contenido:
 
 * Página de servicios con animaciones
 
-* Formulario de contacto operativo Enlace al video: 🔗 Ver demo Sprint 2 ()
+* Formulario de contacto operativo Enlace al video: 🔗 Ver demo Sprint 2 (https://youtu.be/w2TS07d6d_0)
 
 <br></br>
 <br></br>
@@ -92,15 +92,15 @@ Consolidar una presentación final con entregables visuales.
 <br></br>
 # e. Novedades del equipo
 
-🧩 Se desarrolló un formulario de reservas funcional, conectado a una base de datos mediante un CRUD en Python, como parte del aprendizaje práctico del equipo.
+ Se desarrolló un formulario de reservas funcional, conectado a una base de datos mediante un CRUD en Python, como parte del aprendizaje práctico del equipo.
 
-🌐 Se implementó una versión del sitio en WordPress, alojada en InfinityFree, para validar el diseño visual y la estructura de navegación.
+ Se implementó una versión del sitio en WordPress, alojada en InfinityFree, para validar el diseño visual y la estructura de navegación.
 
-🛠️ Se resolvieron errores de despliegue, incluyendo enlaces rotos y conflictos de carga en el hosting gratuito.
+ Se resolvieron errores de despliegue, incluyendo enlaces rotos y conflictos de carga en el hosting gratuito.
 
-📁 Se actualizó la documentación técnica, incluyendo la wiki del Sprint 2, los Issues en GitHub y el diseño final en Canva.
+ Se actualizó la documentación técnica, incluyendo la wiki del Sprint 2, los Issues en GitHub y el diseño final en Canva.
 
-💬 Se fortaleció la comunicación interna, con reuniones diarias y acuerdos claros en el planning y la retrospective.
+ Se fortaleció la comunicación interna, con reuniones diarias y acuerdos claros en el planning y la retrospective.
 <br></br>
 <br></br>
 
