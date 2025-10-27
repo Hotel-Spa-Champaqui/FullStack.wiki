@@ -253,4 +253,31 @@ Durante el desarrollo del proyecto integrador, adquirí y fortalecí diversas ha
 
 * Visual Studio: Utilicé este entorno de desarrollo para editar código, depurar errores y trabajar con tecnologías web como HTML, CSS y JavaScript.
 
+## Hugo Ezequiel Sanchez desarrollador back-end
+## Habilidades adquiridas en el Proyecto Integrador
 
+* Desarrollador Back-end: Es el especialista en la lógica, el servidor, las bases de datos y las APIs del sitio web o aplicación. Se enfoca en que la aplicación funcione correctamente tras bambalinas, gestionando la interacción con la base de datos y la lógica de negocio.
+
+* CRUD (Create, Read, Update, Delete): Es el acrónimo que define las cuatro funciones básicas y persistentes que debe tener cualquier aplicación en una base de datos. Es el pilar de la interacción con la información.
+
+         * Create (Insertar nuevos datos).
+
+         * Read (Consultar datos existentes).
+
+         * Update (Modificar datos).
+
+         * Delete (Eliminar datos).
+
+* Git: Es un sistema de control de versiones distribuido. Permite a los desarrolladores rastrear los cambios en el código fuente durante el desarrollo de software. Es esencial para trabajar en equipo y para revertir a estados anteriores del código si es necesario.
+
+* GitHub: Es una plataforma de alojamiento de código que utiliza Git. Es la herramienta principal para la colaboración, la gestión de proyectos y la revisión de código entre desarrolladores.
+
+* Kanban: Es un marco de trabajo ágil que se utiliza para visualizar el flujo de trabajo, limitar el trabajo en curso y maximizar la eficiencia. Se utiliza a menudo con tableros visuales para seguir el progreso de las tareas.
+
+* Wiki: En el contexto de desarrollo, suele referirse a una base de conocimiento dentro del proyecto (a menudo en GitHub o un sistema similar) utilizada para documentar la arquitectura, las decisiones de diseño, las guías de configuración y otros recursos importantes.
+
+* Versiones de usuario (Historias de Usuario/User Stories): Son descripciones sencillas y concisas de una característica o funcionalidad del software desde la perspectiva del usuario final. Son la base para planificar, priorizar y desarrollar las tareas en metodologías ágiles.
+
+* SQL (Structured Query Language): Es el lenguaje estándar para la gestión y manipulación de datos en bases de datos relacionales. Es crucial para crear, consultar y modificar las bases de datos con las que interactúa el back-end.
+
+Logrando con estas habilidades un perfil sólido, enfocado tanto en la programación de la lógica central (Back-end, CRUD, SQL) como en las metodologías y herramientas de colaboración esenciales para el desarrollo profesional moderno (Git, GitHub, Kanban, Wiki, Versiones de usuario).
