@@ -8,6 +8,7 @@
 |  DER (Diagrama Entidad-Relación) | ![DER](https://github.com/user-attachments/assets/fae551da-d8f5-4c4d-8dd0-cce6b3545c7b) |
 |  Diagrama de Clases              | ![Diagrama de clases](https://github.com/user-attachments/assets/25a929e4-5d0d-4d63-ae9c-074317849441) |
 
-![Poster del Proyecto](https://github.com/Hotel-Spa-Champaqui/FullStack/blob/feature/Documentos/Documentos/Poster%20H%26S%20C.pdf?raw=true)
+<img width="2245" height="3179" alt="Poster H S C" src="https://github.com/user-attachments/assets/fddf02cb-6f41-4aee-93bf-e0699bf7e5d9" />
+
 
 
